@@ -19,11 +19,11 @@
                     "id": 51117837,
                     "language": "Python",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-16T22:46:00Z",
+                    "last_commit": "2026-12-01T17:50:15Z",
                     "open_issues": 1271,
                     "owner": "tensorflow",
                     "repo": "models",
-                    "stars": 77632,
+                    "stars": 77631,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T21:12:11.898Z"
@@ -116,7 +116,7 @@
             "open_issues": 229,
             "owner": "aymericdamien",
             "repo": "TensorFlow-Examples",
-            "stars": 43729,
+            "stars": 43730,
             "topics": [
               "deep-learning",
               "examples",
@@ -213,7 +213,7 @@
             "open_issues": 3,
             "owner": "astorfi",
             "repo": "TensorFlow-World",
-            "stars": 4484,
+            "stars": 4483,
             "topics": [
               "computer-vision",
               "deep-learning",
@@ -458,7 +458,7 @@
             "open_issues": 6,
             "owner": "anishathalye",
             "repo": "neural-style",
-            "stars": 5545,
+            "stars": 5546,
             "topics": []
           },
           "first_seen": "2026-08-28T21:12:11.898Z"
@@ -479,7 +479,7 @@
             "open_issues": 176,
             "owner": "ibab",
             "repo": "tensorflow-wavenet",
-            "stars": 5421,
+            "stars": 5422,
             "topics": []
           },
           "first_seen": "2026-08-28T21:12:11.898Z"
@@ -1243,11 +1243,11 @@
             "id": 45717250,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T23:13:56Z",
-            "open_issues": 3444,
+            "last_commit": "2026-12-02T07:42:22Z",
+            "open_issues": 3462,
             "owner": "tensorflow",
             "repo": "tensorflow",
-            "stars": 201880,
+            "stars": 201954,
             "topics": [
               "deep-learning",
               "deep-neural-networks",
@@ -1273,11 +1273,11 @@
             "id": 51117837,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-16T22:46:00Z",
+            "last_commit": "2026-12-01T17:50:15Z",
             "open_issues": 1271,
             "owner": "tensorflow",
             "repo": "models",
-            "stars": 77632,
+            "stars": 77631,
             "topics": []
           },
           "first_seen": "2026-08-28T21:12:11.898Z"
@@ -1294,11 +1294,11 @@
             "id": 51117837,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-16T22:46:00Z",
+            "last_commit": "2026-12-01T17:50:15Z",
             "open_issues": 1271,
             "owner": "tensorflow",
             "repo": "models",
-            "stars": 77632,
+            "stars": 77631,
             "topics": []
           },
           "first_seen": "2026-08-28T21:12:11.898Z"
@@ -1430,7 +1430,7 @@
             "open_issues": 16,
             "owner": "yahoo",
             "repo": "TensorFlowOnSpark",
-            "stars": 3847,
+            "stars": 3848,
             "topics": [
               "cluster",
               "featured",
@@ -1573,11 +1573,11 @@
             "id": 51117837,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-16T22:46:00Z",
+            "last_commit": "2026-12-01T17:50:15Z",
             "open_issues": 1271,
             "owner": "tensorflow",
             "repo": "models",
-            "stars": 77632,
+            "stars": 77631,
             "topics": []
           },
           "first_seen": "2026-08-28T21:12:11.898Z"
@@ -1587,7 +1587,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T23:29:43.743Z",
+    "last_updated": "2026-12-02T08:07:34.090Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome-TensorFlow-Chinese，TensorFlow 中文资源精选，官方网站，安装教程，入门教程，视频教程，实战项目，学习路径。QQ群：167122861，公众号：磐创AI，微信群二维码：http://www.tensorflownews.com/",
